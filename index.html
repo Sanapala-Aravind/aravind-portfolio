@@ -705,6 +705,17 @@ h1, h2, h3, .logo, .btn {
       line-height: 1.6;
       margin-bottom: 15px;
     }
+    .timeline-body ul {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+      padding-left: 20px;
+      list-style-type: disc;
+    }
+    .timeline-body li {
+      margin-bottom: 8px;
+    }
     .timeline-tech-stack {
       display: flex;
       flex-wrap: wrap;
@@ -1141,7 +1152,7 @@ h1, h2, h3, .logo, .btn {
       
       <div class="about-stats">
         <div class="stat-card">
-          <h3>3+</h3>
+          <h3>5+</h3>
           <p>Years Experience</p>
         </div>
         <div class="stat-card">
@@ -1190,76 +1201,88 @@ h1, h2, h3, .logo, .btn {
   <h2>My <span>Skills</span></h2>
   <div class="skills-container" id="skillsGrid">
     
-    <!-- Category 1: Languages -->
+    <!-- Category 1: Programming Languages -->
     <div class="skills-category-card">
-      <h3><i class="fas fa-code"></i> Languages</h3>
+      <h3><i class="fas fa-code"></i> Programming Languages</h3>
       <div class="skills-category-list">
         <span class="skill-badge">Python</span>
-        <span class="skill-badge">Java</span>
-        <span class="skill-badge">C++</span>
-        <span class="skill-badge">C</span>
-        <span class="skill-badge">C#</span>
-        <span class="skill-badge">Go</span>
-        <span class="skill-badge">JavaScript</span>
         <span class="skill-badge">SQL</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">TypeScript</span>
+        <span class="skill-badge">Java</span>
+        <span class="skill-badge">C</span>
+        <span class="skill-badge">C++</span>
+        <span class="skill-badge">C#</span>
+        <span class="skill-badge">HTML</span>
+        <span class="skill-badge">CSS</span>
       </div>
     </div>
     
-    <!-- Category 2: Frameworks & Web -->
+    <!-- Category 2: Databases & Cloud -->
     <div class="skills-category-card">
-      <h3><i class="fas fa-laptop-code"></i> Frameworks & Web</h3>
+      <h3><i class="fas fa-database"></i> Databases & Cloud</h3>
+      <div class="skills-category-list">
+        <span class="skill-badge">PostgreSQL</span>
+        <span class="skill-badge">MySQL</span>
+        <span class="skill-badge">Oracle DB</span>
+        <span class="skill-badge">MongoDB</span>
+        <span class="skill-badge">DynamoDB</span>
+        <span class="skill-badge">AWS</span>
+        <span class="skill-badge">Amazon ECS</span>
+        <span class="skill-badge">Amazon EKS</span>
+        <span class="skill-badge">Microsoft Azure</span>
+      </div>
+    </div>
+    
+    <!-- Category 3: Frameworks -->
+    <div class="skills-category-card">
+      <h3><i class="fas fa-laptop-code"></i> Frameworks</h3>
       <div class="skills-category-list">
         <span class="skill-badge">Flask</span>
-        <span class="skill-badge">Django</span>
-        <span class="skill-badge">React.js</span>
-        <span class="skill-badge">Node.js</span>
-        <span class="skill-badge">Bootstrap</span>
+        <span class="skill-badge">FastAPI</span>
+        <span class="skill-badge">Django REST Framework</span>
+        <span class="skill-badge">Spring Boot</span>
+        <span class="skill-badge">React JS</span>
+        <span class="skill-badge">Angular JS</span>
+        <span class="skill-badge">LangChain</span>
+        <span class="skill-badge">PyTorch</span>
+        <span class="skill-badge">TensorFlow</span>
+        <span class="skill-badge">NumPy</span>
       </div>
     </div>
     
-    <!-- Category 3: Databases -->
+    <!-- Category 4: Tools & Technologies -->
     <div class="skills-category-card">
-      <h3><i class="fas fa-database"></i> Databases & Cache</h3>
+      <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
       <div class="skills-category-list">
-        <span class="skill-badge">MySQL</span>
-        <span class="skill-badge">PostgreSQL</span>
-        <span class="skill-badge">Cassandra</span>
-        <span class="skill-badge">DynamoDB</span>
-        <span class="skill-badge">Redis</span>
-        <span class="skill-badge">Cosmos DB</span>
-        <span class="skill-badge">NoSQL</span>
-      </div>
-    </div>
-    
-    <!-- Category 4: Cloud & DevOps -->
-    <div class="skills-category-card">
-      <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
-      <div class="skills-category-list">
-        <span class="skill-badge">AWS</span>
-        <span class="skill-badge">Azure</span>
-        <span class="skill-badge">GCP</span>
         <span class="skill-badge">Docker</span>
         <span class="skill-badge">Kubernetes</span>
+        <span class="skill-badge">Jenkins</span>
         <span class="skill-badge">Terraform</span>
+        <span class="skill-badge">CI/CD Pipelines</span>
+        <span class="skill-badge">Prometheus</span>
+        <span class="skill-badge">Grafana</span>
+        <span class="skill-badge">Datadog</span>
+        <span class="skill-badge">Jupyter Notebook</span>
+        <span class="skill-badge">Jira</span>
+        <span class="skill-badge">Git</span>
+        <span class="skill-badge">Tableau</span>
+        <span class="skill-badge">Apache Kafka</span>
+        <span class="skill-badge">AWS Glue</span>
+        <span class="skill-badge">ETL/ELT Pipelines</span>
       </div>
     </div>
 
-    <!-- Category 5: Data Eng & Analytics -->
+    <!-- Category 5: OS & System Tools -->
     <div class="skills-category-card">
-      <h3><i class="fas fa-server"></i> Data Eng & Tools</h3>
+      <h3><i class="fas fa-server"></i> OS &amp; System Tools</h3>
       <div class="skills-category-list">
-        <span class="skill-badge">Data Pipelines</span>
-        <span class="skill-badge">ETL</span>
-        <span class="skill-badge">TensorFlow</span>
-        <span class="skill-badge">PyTorch</span>
-        <span class="skill-badge">Scikit-learn</span>
-        <span class="skill-badge">Power BI</span>
-        <span class="skill-badge">Datadog</span>
-        <span class="skill-badge">Jenkins</span>
-        <span class="skill-badge">GitHub</span>
-        <span class="skill-badge">CI/CD</span>
-        <span class="skill-badge">Agile</span>
-        <span class="skill-badge">Scrum</span>
+        <span class="skill-badge">Linux</span>
+        <span class="skill-badge">Windows</span>
+        <span class="skill-badge">Shell Scripting</span>
+        <span class="skill-badge">TCP/IP</span>
+        <span class="skill-badge">DNS</span>
+        <span class="skill-badge">HTTP/HTTPS</span>
       </div>
     </div>
 
@@ -1283,17 +1306,28 @@ h1, h2, h3, .logo, .btn {
         </div>
         <span class="timeline-date"><i class="far fa-calendar-alt" style="margin-right: 5px;"></i> Aug 2024 – Present</span>
         <div class="timeline-body">
-          <p>Designed and deployed high-availability architectures using AWS EC2, ELB, Auto Scaling, and Lambda. Built ETL pipelines with AWS Glue, transferring data into S3 and Redshift for large-scale analytics. Developed RESTful microservices using Python (Flask), integrated with Cassandra, DynamoDB, and Kafka for real-time and batch processing. Automated CI/CD workflows with Jenkins and Maven, reducing deployment time by 60%, and followed Agile/Scrum methodologies to enhance delivery efficiency.</p>
+          <ul>
+            <li>Built and shipped a full-stack platform for an AI-powered recommendation system, developing Python Flask APIs and a React web interface to deliver real-time insights to 500+ active users.</li>
+            <li>Implemented AI-driven workflows using LangChain, PyTorch, and LLM APIs with RAG-based context injection, improving recommendation precision by 35% while maintaining predictable latency.</li>
+            <li>Designed ETL pipelines to transform raw agronomy signals into model-ready features through validation, normalization, deduplication, and backfills.</li>
+            <li>Improved deployment reliability by containerizing services with Docker and deploying on AWS ECS/EKS with CI/CD, automated tests, monitoring, and alerting.</li>
+            <li>Built backend services connecting frontend workflows, recommendation engines, and data services, improving maintainability and reducing operational overhead.</li>
+            <li>Collaborated with researchers and stakeholders to translate agronomy use cases into scalable features and reliable user-facing insights.</li>
+          </ul>
         </div>
         <div class="timeline-tech-stack">
           <span class="skill-badge">Python</span>
           <span class="skill-badge">Flask</span>
+          <span class="skill-badge">React JS</span>
+          <span class="skill-badge">LangChain</span>
+          <span class="skill-badge">PyTorch</span>
+          <span class="skill-badge">SQL</span>
+          <span class="skill-badge">Docker</span>
           <span class="skill-badge">AWS</span>
-          <span class="skill-badge">Kafka</span>
-          <span class="skill-badge">Cassandra</span>
-          <span class="skill-badge">DynamoDB</span>
-          <span class="skill-badge">Jenkins</span>
-          <span class="skill-badge">Agile</span>
+          <span class="skill-badge">Amazon ECS</span>
+          <span class="skill-badge">Amazon EKS</span>
+          <span class="skill-badge">CI/CD Pipelines</span>
+          <span class="skill-badge">Grafana</span>
         </div>
       </div>
     </div>
@@ -1305,23 +1339,33 @@ h1, h2, h3, .logo, .btn {
         <div class="timeline-header">
           <img alt="TCS Logo" class="timeline-logo" loading="lazy" src="https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/media-kit/tcs-light-logo.png">
           <div class="timeline-title">
-            <h3>Data Engineer</h3>
-            <h4>Tata Consultancy Services</h4>
+            <h3>Software Engineer</h3>
+            <h4>TCS</h4>
           </div>
         </div>
-        <span class="timeline-date"><i class="far fa-calendar-alt" style="margin-right: 5px;"></i> Feb 2021 – Nov 2022</span>
+        <span class="timeline-date"><i class="far fa-calendar-alt" style="margin-right: 5px;"></i> Jan 2021 – Dec 2022</span>
         <div class="timeline-body">
-          <p>Designed and orchestrated data pipelines using Azure Data Factory, Spark SQL, T-SQL, and Databricks to manage scalable data ingestion and transformation in Azure Data Lake and Synapse. Integrated GCP services including Pub/Sub and BigQuery for real-time analytics. Developed REST APIs in Node.js, implemented caching via Redis, and created reporting solutions using Power BI and Cosmos DB. Automated deployments with Terraform and monitored infrastructure using Datadog, ensuring system reliability and performance.</p>
+          <ul>
+            <li>Developed and operated full-stack services, building Python backend APIs backed by relational databases and integrating them into production web applications used by 5+ enterprise teams.</li>
+            <li>Improved database performance through schema migrations, indexing, and query tuning on multi-table datasets, reducing average API latency by 20% under peak load.</li>
+            <li>Designed and automated CI/CD pipelines using Jenkins, Docker, and Terraform, enabling repeatable builds and 60% faster release cycles.</li>
+            <li>Implemented observability tools with centralized logging, distributed tracing, and Prometheus/Grafana dashboards, accelerating incident diagnosis and increasing platform uptime by 35%.</li>
+            <li>Delivered features from user stories to production in an Agile team, shipping bi-weekly tested releases while maintaining 99.9% uptime.</li>
+            <li>Strengthened system security through least-privilege access, secrets rotation, and audit-friendly logging for safer production operations.</li>
+          </ul>
         </div>
         <div class="timeline-tech-stack">
-          <span class="skill-badge">Azure</span>
-          <span class="skill-badge">GCP</span>
-          <span class="skill-badge">Node.js</span>
-          <span class="skill-badge">Redis</span>
-          <span class="skill-badge">Cosmos DB</span>
-          <span class="skill-badge">Power BI</span>
+          <span class="skill-badge">Python</span>
+          <span class="skill-badge">SQL</span>
+          <span class="skill-badge">MySQL</span>
+          <span class="skill-badge">PostgreSQL</span>
+          <span class="skill-badge">Jenkins</span>
+          <span class="skill-badge">Docker</span>
           <span class="skill-badge">Terraform</span>
-          <span class="skill-badge">Datadog</span>
+          <span class="skill-badge">CI/CD Pipelines</span>
+          <span class="skill-badge">Grafana</span>
+          <span class="skill-badge">Git</span>
+          <span class="skill-badge">Linux</span>
         </div>
       </div>
     </div>
@@ -1331,25 +1375,29 @@ h1, h2, h3, .logo, .btn {
       <div class="timeline-badge"></div>
       <div class="timeline-content">
         <div class="timeline-header">
-          <img alt="TCS Logo" class="timeline-logo" loading="lazy" src="https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/media-kit/tcs-light-logo.png">
+          <img alt="IBM Logo" class="timeline-logo" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg">
           <div class="timeline-title">
-            <h3>System Engineer</h3>
-            <h4>Tata Consultancy Services</h4>
+            <h3>Software Engineer Intern</h3>
+            <h4>IBM</h4>
           </div>
         </div>
-        <span class="timeline-date"><i class="far fa-calendar-alt" style="margin-right: 5px;"></i> Jul 2020 – Jan 2021</span>
+        <span class="timeline-date"><i class="far fa-calendar-alt" style="margin-right: 5px;"></i> May 2019 – Jul 2020</span>
         <div class="timeline-body">
-          <p>Developed and deployed AWS infrastructure including VPC, S3, and CloudWatch to support scalable web applications. Built ETL workflows using Go, Python, and Docker, and optimized SQL and Aurora PostgreSQL databases for performance and cost savings. Created internal monitoring tools with C# to streamline microservice debugging, reducing resolution time by 35%. Collaborated in Agile teams using Git, Jira, and Confluence to deliver reliable and automated solutions.</p>
+          <ul>
+            <li>Developed and optimized SQL queries on large multi-table datasets using joins, aggregations, and indexing strategies to support reporting and downstream workflows, helping reduce query runtime by 35%.</li>
+            <li>Integrated business logic into REST APIs and improved read efficiency through caching and connection pooling, contributing to better responsiveness during peak traffic.</li>
+            <li>Built and maintained data pipelines for ingesting operational records and business signals, applying validation, deduplication, and backfills to improve data quality and usability.</li>
+          </ul>
         </div>
         <div class="timeline-tech-stack">
-          <span class="skill-badge">AWS</span>
-          <span class="skill-badge">Go</span>
+          <span class="skill-badge">SQL</span>
           <span class="skill-badge">Python</span>
-          <span class="skill-badge">Docker</span>
+          <span class="skill-badge">MySQL</span>
           <span class="skill-badge">PostgreSQL</span>
-          <span class="skill-badge">C#</span>
+          <span class="skill-badge">REST APIs</span>
+          <span class="skill-badge">ETL Pipelines</span>
           <span class="skill-badge">Git</span>
-          <span class="skill-badge">Jira</span>
+          <span class="skill-badge">Linux</span>
         </div>
       </div>
     </div>
@@ -1529,7 +1577,7 @@ h1, h2, h3, .logo, .btn {
 <button aria-label="Scroll to top" id="toTop" title="Back to top">↑</button>
 <script>
     // Typing effect (hero roles)
-    const roles = ["Software Engineer","Data Engineer","Web Developer","QA Engineer"];
+    const roles = ["Software Engineer","Full-stack Engineer","Backend Developer","Data Engineer"];
     const dynamicText = document.getElementById("dynamic-text");
     let idx = 0;
     function typeEffect(text, cb){
